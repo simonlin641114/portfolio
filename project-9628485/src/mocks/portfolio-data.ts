@@ -84,6 +84,18 @@ export const modelWorksProjects = [
 
 export const filmPhotographyProjects = [
   {
+    id: 19,
+    title: "SLOTHFUL 26 AW Collection",
+    description: "品牌形象影片",
+    coverImage: "/covers/slothful-26aw.jpg",
+    category: "Brand",
+    year: "Dec 06, 2026",
+    type: "video",
+    videoUrl: "https://player.vimeo.com/video/1253020276?badge=0&autopause=0&player_id=0&app_id=58479",
+    videoAspectRatio: "portrait",
+    images: []
+  },
+  {
     id: 18,
     title: "PICKLE RUN with tantan",
     description: "跑步活動紀錄影片",
